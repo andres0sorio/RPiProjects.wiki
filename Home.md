@@ -9,5 +9,5 @@ I used one of my Pis as a Load Balancer using Ngynx. It was Plan B as we were ex
 * Planned projects:
 
 RPi clusters. I plan to have a mini cluster and use Torque PBS to make it work as a batch queue system.
-I will have to buy some additional RPi.
+I will have to buy some additional RPi. Already, I managed to compile successfully Torque 6.0.1 and configured it as a 0-node cluster (it submits jobs to itself). It works with this amazing tool called [Ganga](https://github.com/ganga-devs/ganga/wiki).
 
